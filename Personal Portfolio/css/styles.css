@@ -269,6 +269,15 @@ body > footer {
     color: #a8b5c3;
     font-size: 1.1em;
 }
+
+.github-link {
+    text-decoration: underline;
+    color: white;
+}
+
+.github-link:hover {
+    color: #f21b24;
+}
 /*PROJECT CARD*/
 .project-card {
     max-width: 800px;
