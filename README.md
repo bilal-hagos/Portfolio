@@ -6,10 +6,10 @@ This portfolio introduces me, documents my learning journey, and highlights proj
 
 
 ## Pages
--`index.html` - Home
--`about.html` - About me and my journey
--`work.html` - Projects I have worked on
-`contact.html` - Contact information
+- `index.html`: Home
+- `about.html`: About me and my journey
+- `work.html`: Projects I have worked on
+- `contact.html`: Contact information
 
 ## Technologies
 - HTML5
